@@ -1,0 +1,386 @@
+/* ================================
+   Village Detail Page Styles
+   ================================ */
+
+.village-detail-container {
+  background: linear-gradient(135deg, #f5f8fa, #eef3f7);
+  padding: 40px 60px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  max-width: 1100px;
+  margin: 40px auto;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Back Button */
+.back-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.back-btn:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* Page Title */
+.village-detail-container h2 {
+  color: #0b507d;
+  margin-bottom: 25px;
+  font-size: 2rem;
+  text-align: center;
+  font-weight: 700;
+  position: relative;
+}
+
+.village-detail-container h2::after {
+  content: "";
+  width: 80px;
+  height: 3px;
+  background: #007bff;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 3px;
+}
+
+/* Village Info Box */
+.village-info {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease;
+}
+
+.village-info:hover {
+  transform: translateY(-3px);
+}
+
+.village-info p {
+  margin: 8px 0;
+  font-size: 1rem;
+  color: #444;
+}
+
+.village-info strong {
+  color: #0b507d;
+  font-weight: 600;
+}
+
+/* Status Badge */
+.status-badge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.status-on-track {
+  background-color: #e8f5e9;
+  color: #4caf50;
+}
+
+.status-at-risk {
+  background-color: #fff3e0;
+  color: #ff9800;
+}
+
+.status-delayed {
+  background-color: #ffebee;
+  color: #f44336;
+}
+
+/* Embedded Map */
+.village-map {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #ccc;
+  margin-top: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .village-detail-container {
+    padding: 25px;
+    margin: 20px;
+  }
+
+  .village-detail-container h2 {
+    font-size: 1.6rem;
+  }
+
+  .village-info {
+    padding: 20px;
+  }
+}
+
+
+
+
+.detail-page-container {
+  padding: 30px;
+  background-color: #f9fafb;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.detail-header h1 {
+  color: #0b507d;
+}
+
+.progress-bar-bg {
+  height: 10px;
+  background: #ddd;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 10px;
+  background: linear-gradient(90deg, #4CAF50, #0c7cd5);
+  border-radius: 5px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.back-link {
+  background: #0c7cd5;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.village-map {
+  width: 100%;
+  height: 350px;
+  border: 0;
+  border-radius: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.village-detail-container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.village-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.village-header h1 {
+  font-size: 2rem;
+  color: #004e89;
+}
+
+.village-hi {
+  font-weight: 400;
+  color: #555;
+}
+
+.village-location {
+  color: #666;
+  margin-top: 5px;
+}
+
+.back-link {
+  background: none;
+  border: none;
+  color: #007bff;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.village-stats ul,
+.village-amenities ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.village-stats li,
+.village-amenities li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.progress-bar-container {
+  background: #e5e9f0;
+  border-radius: 10px;
+  height: 10px;
+  margin-top: 10px;
+}
+
+.progress-bar {
+  height: 10px;
+  background: linear-gradient(90deg, #28a745, #00c6ff);
+  border-radius: 10px;
+  transition: width 0.4s ease-in-out;
+}
+
+.village-main-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.village-map-frame {
+  width: 100%;
+  height: 350px;
+  border: none;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .village-main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+/* VillageDetailPage.css */
+
+.detail-page-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 8px 15px;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.back-link:hover {
+  background: #0056b3;
+}
+
+.detail-header {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.detail-header h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #333;
+}
+
+.detail-header p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.progress-indicator {
+  margin-bottom: 20px;
+}
+
+.progress-bar-bg {
+  background: #ddd;
+  border-radius: 8px;
+  height: 20px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background: #4caf50;
+  height: 100%;
+  transition: width 0.4s ease-in-out;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.project-status-card, .location-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.project-status-card h2, .location-card h2 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #333;
+}
+
+.project-status-card ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.project-status-card ul li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.map-placeholder {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+}

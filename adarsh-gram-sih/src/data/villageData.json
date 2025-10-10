@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "name_en": "Sitarampur",
+    "name_hi": "सीतारामपुर",
+    "state": "Madhya Pradesh",
+    "district": "Bhopal",
+    "lat": 23.2599,
+    "lng": 77.4126,
+    "population": 3200,
+    "sc_percent": 58,
+    "developmentScore": 68,
+    "progress": 70,
+    "project_status": {
+      "Road Construction": "85% (On Track)",
+      "School Building": "75% (Delayed)",
+      "Water Supply": "95% (Completed)"
+    },
+    "amenities": {
+      "Primary School": "Yes",
+      "High School": "Yes",
+      "Health Centre": "Yes",
+      "Electricity": "Yes",
+      "Road Connectivity": "Good",
+      "Water Supply": "Functional",
+      "Internet Access": "Partial"
+    }
+  },
+  {
+    "id": 2,
+    "name_en": "Rampur",
+    "name_hi": "रामपुर",
+    "state": "Madhya Pradesh",
+    "district": "Indore",
+    "lat": 22.7196,
+    "lng": 75.8577,
+    "population": 4500,
+    "sc_percent": 62,
+    "developmentScore": 72,
+    "progress": 80,
+    "project_status": {
+      "Road Construction": "70% (On Track)",
+      "School Building": "60% (Delayed)",
+      "Water Supply": "100% (Completed)"
+    },
+    "amenities": {
+      "Primary School": "Yes",
+      "High School": "No",
+      "Health Centre": "Yes",
+      "Electricity": "Yes",
+      "Road Connectivity": "Average",
+      "Water Supply": "Functional",
+      "Internet Access": "Yes"
+    }
+  },
+  {
+    "id": 3,
+    "name_en": "Kishorpur",
+    "name_hi": "किशोरपुर",
+    "state": "Madhya Pradesh",
+    "district": "Gwalior",
+    "lat": 26.2183,
+    "lng": 78.1828,
+    "population": 2900,
+    "sc_percent": 55,
+    "developmentScore": 65,
+    "progress": 60,
+    "project_status": {
+      "Road Construction": "50% (Delayed)",
+      "School Building": "80% (On Track)",
+      "Water Supply": "90% (Completed)"
+    },
+    "amenities": {
+      "Primary School": "Yes",
+      "High School": "Yes",
+      "Health Centre": "No",
+      "Electricity": "Yes",
+      "Road Connectivity": "Poor",
+      "Water Supply": "Partial",
+      "Internet Access": "No"
+    }
+  },
+  {
+    "id": 4,
+    "name_en": "Lakshmipur",
+    "name_hi": "लक्ष्मीपुर",
+    "state": "Madhya Pradesh",
+    "district": "Ujjain",
+    "lat": 23.1793,
+    "lng": 75.7849,
+    "population": 3800,
+    "sc_percent": 60,
+    "developmentScore": 70,
+    "progress": 75,
+    "project_status": {
+      "Road Construction": "80% (On Track)",
+      "School Building": "70% (Delayed)",
+      "Water Supply": "85% (Completed)"
+    },
+    "amenities": {
+      "Primary School": "Yes",
+      "High School": "Yes",
+      "Health Centre": "Yes",
+      "Electricity": "Yes",
+      "Road Connectivity": "Good",
+      "Water Supply": "Functional",
+      "Internet Access": "Yes"
+    }
+  },
+  {
+    "id": 5,
+    "name_en": "Rajapur",
+    "name_hi": "राजापुर",
+    "state": "Madhya Pradesh",
+    "district": "Satna",
+    "lat": 24.6000,
+    "lng": 80.8323,
+    "population": 2700,
+    "sc_percent": 57,
+    "developmentScore": 63,
+    "progress": 65,
+    "project_status": {
+      "Road Construction": "60% (Delayed)",
+      "School Building": "85% (On Track)",
+      "Water Supply": "80% (Completed)"
+    },
+    "amenities": {
+      "Primary School": "Yes",
+      "High School": "No",
+      "Health Centre": "No",
+      "Electricity": "Yes",
+      "Road Connectivity": "Average",
+      "Water Supply": "Partial",
+      "Internet Access": "Partial"
+    }
+  },
+  {
+    "id": 6,
+    "name_en": "Bhavanipur",
+    "name_hi": "भवनिपुर",
+    "state": "Madhya Pradesh",
+    "district": "Rewa",
+    "lat": 24.5360,
+    "lng": 81.2953,
+    "population": 3100,
+    "sc_percent": 64,
+    "developmentScore": 67,
+    "progress": 72,
+    "project_status": {
+      "Road Construction": "75% (On Track)",
+      "School Building": "65% (Delayed)",
+      "Water Supply": "90% (Completed)"
+    },
+    "amenities": {
+      "Primary School": "Yes",
+      "High School": "Yes",
+      "Health Centre": "Yes",
+      "Electricity": "Yes",
+      "Road Connectivity": "Good",
+      "Water Supply": "Functional",
+      "Internet Access": "Partial"
+    }
+  },
+  {
+    "id": 7,
+    "name_en": "Chandrapur",
+    "name_hi": "चंद्रपुर",
+    "state": "Madhya Pradesh",
+    "district": "Chhindwara",
+    "lat": 22.0574,
+    "lng": 78.9382,
+    "population": 3600,
+    "sc_percent": 59,
+    "developmentScore": 69,
+    "progress": 78,
+    "project_status": {
+      "Road Construction": "90% (On Track)",
+      "School Building": "80% (On Track)",
+      "Water Supply": "95% (Completed)"
+    },
+    "amenities": {
+      "Primary School": "Yes",
+      "High School": "Yes",
+      "Health Centre": "Yes",
+      "Electricity": "Yes",
+      "Road Connectivity": "Excellent",
+      "Water Supply": "Functional",
+      "Internet Access": "Yes"
+    }
+  },
+  {
+    "id": 8,
+    "name_en": "Gopalpur",
+    "name_hi": "गोपालपुर",
+    "state": "Madhya Pradesh",
+    "district": "Dewas",
+    "lat": 22.9658,
+    "lng": 76.0500,
+    "population": 2800,
+    "sc_percent": 56,
+    "developmentScore": 64,
+    "progress": 68,
+    "project_status": {
+      "Road Construction": "65% (Delayed)",
+      "School Building": "70% (On Track)",
+      "Water Supply": "85% (Completed)"
+    },
+    "amenities": {
+      "Primary School": "Yes",
+      "High School": "No",
+      "Health Centre": "Yes",
+      "Electricity": "Yes",
+      "Road Connectivity": "Average",
+      "Water Supply": "Partial",
+      "Internet Access": "No"
+    }
+  },
+  {
+    "id": 9,
+    "name_en": "Haripur",
+    "name_hi": "हरिपुर",
+    "state": "Madhya Pradesh",
+    "district": "Sehore",
+    "lat": 23.2030,
+    "lng": 77.0930,
+    "population": 2500,
+    "sc_percent": 54,
+    "developmentScore": 60,
+    "progress": 55,
+    "project_status": {
+      "Road Construction": "50% (Delayed)",
+      "School Building": "60% (Delayed)",
+      "Water Supply": "75% (Completed)"
+    },
+    "amenities": {
+      "Primary School": "Yes",
+      "High School": "No",
+      "Health Centre": "No",
+      "Electricity": "Yes",
+      "Road Connectivity": "Poor",
+      "Water Supply": "Partial",
+      "Internet Access": "No"
+    }
+  },
+  {
+    "id": 10,
+    "name_en": "Jaihindpur",
+    "name_hi": "जयहिंदपुर",
+    "state": "Madhya Pradesh",
+    "district": "Vidisha",
+    "lat": 23.5260,
+    "lng": 77.8110,
+    "population": 4000,
+    "sc_percent": 61,
+    "developmentScore": 71,
+    "progress": 82,
+    "project_status": {
+      "Road Construction": "88% (On Track)",
+      "School Building": "77% (On Track)",
+      "Water Supply": "92% (Completed)"
+    },
+    "amenities": {
+      "Primary School": "Yes",
+      "High School": "Yes",
+      "Health Centre": "Yes",
+      "Electricity": "Yes",
+      "Road Connectivity": "Good",
+      "Water Supply": "Functional",
+      "Internet Access": "Yes"
+    }
+  }
+]
