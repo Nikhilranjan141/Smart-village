@@ -301,9 +301,9 @@ const AdminLayout = ({ userId, handleLogout }) => {
       </main>
 
       {/* Footer */}
-      <footer className="admin-footer">
+      {/* <footer className="admin-footer">
         <p>© 2025 SC Village Development Monitoring System | Designed for SIH</p>
-      </footer>
+      </footer> */}
     </div>
   );
 };
